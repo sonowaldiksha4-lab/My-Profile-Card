@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It's Me!!</title>
+   <link rel="stylesheet"
+  href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+*,
+*:before,
+*:after {
+	box-sizing:padding-box;
+}
+
+body {
+	line-height: 1.5;
+	min-height: 100vh;
+	font-family: "Be Vietnam Pro", sans-serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #060606;
+}
+.profile{
+    background-color: #18141e;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 3rem;
+    width: 90%;
+    position: relative;
+    text-align: center;
+    color:#f1f3f3;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+    background-image: linear-gradient(135deg,rgba(117,46,124,0.35),rgba(115, 74, 88, 0.1) 15%,#1b2028 20%,#1b2028);
+}
+.profile::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: -3px;
+    bottom: -3px;
+    left: -3px;
+    right: -3px;
+    z-index: -1;
+    border-radius: 16px;
+    
+}
+.profile-image{
+    position: relative;
+    overflow: hidden;
+    height: 175px;
+    width: 175px;
+    border-radius: 50%;
+    img{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 100%;
+    }
+
+}
+.profile-username{
+   background-color: #876375;
+   border: 3px solid black;
+   border-radius: 9px;
+   width: 250px;
+   color: black;
+}
+.profile-actions{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    &>*{
+        margin: 0 0.25rem;
+    }
+}
+.btn{
+    background-color: #90a6ae;
+    width: 50px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profile-links{
+    background-color:transparent;
+    padding: 10px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.link--icon{
+     color: #876375;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     transform: 0.2s ease,color 0.2s ease;
+}
+.link--icon i{
+    font-size:xx-large;
+
+}
+.link--icon:hover{
+     color: blueviolet;
+     transform: translateY(-3px);
+}
+    </style>
+</head>
+<body>
+    <article class="profile">
+       <div class="profile-image">
+        <img src="WhatsApp Image 2026-05-21 at 01.17.29.jpeg"  >
+       </div>
+       <h2 class="profile-username">Diksha Sonowal</h2>
+       <h3>Hi, I’m a 2nd-year Computer Science student at Indian Institute of Information Technology Guwahati with a growing interest in web development and problem-solving. Currently learning HTML, CSS, and JavaScript while strengthening my DSA skills using C. Apart from coding, I enjoy playing badminton and expressing creativity through painting. Passionate about learning, building, and continuously improving as a developer. </h3>
+       <div class="profile-actions">
+
+           <button class="btn btn--icon">
+               <i class="ph ph-export"></i>
+            </button>
+            <button class="btn btn--icon">
+                <i class="ph ph-dots-three-outline"></i>
+            </button>
+        </div>
+    <div class="profile-links">
+        <a href="https://www.linkedin.com/in/diksha-sonowal-622617381?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="link link--icon">
+            <i class="ph ph-linkedin-logo"></i>
+        </a>
+        <a href="https://www.instagram.com/dik_sh.a/" class="link link--icon">
+            <i class="ph ph-instagram-logo"></i>
+        </a>
+        <a href="https://github.com/sonowaldiksha4-lab" class="link link--icon">
+            <i class="ph ph-github-logo"></i>
+        </a>
+    </div>
+    </article>
+</body>
+</html>
